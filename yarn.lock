@@ -866,10 +866,10 @@
   dependencies:
     "@babel/runtime-corejs3" "^7.14.9"
 
-"@redis/client@6.3.1":
-  version "6.3.1"
-  resolved "https://registry.yarnpkg.com/@redis/client/-/client-6.3.1.tgz#2c77b3835ddfecb7024b0518d363f0fba07fadb7"
-  integrity sha512-masbfVKULdoAofwddepZxRhWa4w6zvBHn6TRn90TRPrRkVIlGCur3pFqwWaCbMxtYI9twepkz63e/T/tEH8GjA==
+"@redis/client@6.4.0":
+  version "6.4.0"
+  resolved "https://registry.yarnpkg.com/@redis/client/-/client-6.4.0.tgz#5d0f49ef8f046f176e39752b71367e6f6ae57819"
+  integrity sha512-XEFSX0W1BUVFwtWC41vk5P/U5CqvacBWypFbmYHdF1gJeIYWWmEzsM2R5mPb+65SdODFQk7xuuMPFP6s1t9nhw==
 
 "@renovatebot/base-image@14.2.0":
   version "14.2.0"
@@ -1673,10 +1673,10 @@ croner@10.0.1:
   resolved "https://registry.yarnpkg.com/croner/-/croner-10.0.1.tgz#4eb92806c99539146dbe2f3ee3907e319cb2847a"
   integrity sha512-ixNtAJndqh173VQ4KodSdJEI6nuioBWI0V1ITNKhZZsO0pEMoDxz539T4FTTbSZ/xIOSuDnzxLVRqBVSvPNE2g==
 
-cronstrue@3.43.0:
-  version "3.43.0"
-  resolved "https://registry.yarnpkg.com/cronstrue/-/cronstrue-3.43.0.tgz#7a60048ce069b3d4109fc296846f659d07e6ac40"
-  integrity sha512-VLCgQYlnbRJv76ZJesXhlqNvUU58rPxscLqWf1OavLJXwkir3ouJ4GTSHLtZ+MHXv8d5TxxLppzrThtz2Np63w==
+cronstrue@3.44.0:
+  version "3.44.0"
+  resolved "https://registry.yarnpkg.com/cronstrue/-/cronstrue-3.44.0.tgz#7a8779880e9301fc0b677a44c1439c2154362797"
+  integrity sha512-+CeFdkuMqhVs3JajcSYuAFgjVUGFSXFYq7qJqYrCXle7wG3+ML1hBRvT9qSaQ+Axu9VsuWEStmCWNTocd0ZM+g==
 
 cross-spawn@^7.0.3:
   version "7.1.2"
@@ -3837,10 +3837,10 @@ remark@15.0.1:
     remark-stringify "^11.0.0"
     unified "^11.0.0"
 
-renovate@^45.4.0:
-  version "45.4.0"
-  resolved "https://registry.yarnpkg.com/renovate/-/renovate-45.4.0.tgz#f75a6d0027943b8b735e216414e683b54f1f184e"
-  integrity sha512-xc/nMBSag0iyM5dDEx7ybIYRo7aKqA/b7TSc/YSPHgk4Q8h22tHUEZ/kisZl0SVlSqEQwHxpg7bXc1StV9og1A==
+renovate@^45.6.3:
+  version "45.6.3"
+  resolved "https://registry.yarnpkg.com/renovate/-/renovate-45.6.3.tgz#d11bedd87492df4c05c4e2ccadc8f85a72567b6c"
+  integrity sha512-5YZA8ipcklqWOsbz2Fv/R+2kHO6nlym8BfwO9fq7NMErul2nlQpMsPUHlrVnbH2GqHpj0rXAOQpKN8PC891shA==
   dependencies:
     "@aws-sdk/client-codecommit" "3.1139.0"
     "@aws-sdk/client-ec2" "3.1139.0"
@@ -3872,7 +3872,7 @@ renovate@^45.4.0:
     "@opentelemetry/semantic-conventions" "1.45.0"
     "@pnpm/parse-overrides" "1001.0.4"
     "@qnighy/marshal" "0.1.3"
-    "@redis/client" "6.3.1"
+    "@redis/client" "6.4.0"
     "@renovatebot/base-image" "14.2.0"
     "@renovatebot/detect-tools" "5.0.0"
     "@renovatebot/good-enough-parser" "4.0.3"
@@ -3896,7 +3896,7 @@ renovate@^45.4.0:
     commander "15.1.0"
     common-tags "1.8.2"
     croner "10.0.1"
-    cronstrue "3.43.0"
+    cronstrue "3.44.0"
     deepmerge "4.3.1"
     dequal "2.0.3"
     detect-indent "7.0.2"
