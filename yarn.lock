@@ -403,10 +403,10 @@
   dependencies:
     fs-extra "11.3.0"
 
-"@containerbase/base@15.1.12":
-  version "15.1.12"
-  resolved "https://registry.yarnpkg.com/@containerbase/base/-/base-15.1.12.tgz#2f818c8bce26d5458af545c7e4b6468d70cff6c3"
-  integrity sha512-RKyCdPnPt1G+pCrfcLhRzDtjUfSvFn9w2EaHdpoi9UoR4BTmgB5xr8EXDDdu/lESGHEYGrFIgPAy1W5pX/QjXg==
+"@containerbase/base@15.1.13":
+  version "15.1.13"
+  resolved "https://registry.yarnpkg.com/@containerbase/base/-/base-15.1.13.tgz#8b3b9c1f914f1ac9206e93e104379b2ac4c6dfd7"
+  integrity sha512-XMyByETord4Bvt+aenhxcj5cspvW3eUqzt9cheqo7DOBAyXy/YhQK9b4R+nUnqugnwrhUaB88b/9u0bzNdSRsA==
   dependencies:
     semver "^7.8.5"
 
@@ -878,12 +878,12 @@
   resolved "https://registry.yarnpkg.com/@redis/client/-/client-6.4.0.tgz#5d0f49ef8f046f176e39752b71367e6f6ae57819"
   integrity sha512-XEFSX0W1BUVFwtWC41vk5P/U5CqvacBWypFbmYHdF1gJeIYWWmEzsM2R5mPb+65SdODFQk7xuuMPFP6s1t9nhw==
 
-"@renovatebot/base-image@14.6.6":
-  version "14.6.6"
-  resolved "https://registry.yarnpkg.com/@renovatebot/base-image/-/base-image-14.6.6.tgz#4f2b7693f5a1db514a86a6f401f967b6ff5c1e5f"
-  integrity sha512-sS/O87H3Yev21dh4PVPPdhw4UKEn8T+aJSi0DuqDgzl9NNc8UzgGFeIUL+NtUz9kquBfvdCoFLEN5cc0LccpMg==
+"@renovatebot/base-image@14.8.0":
+  version "14.8.0"
+  resolved "https://registry.yarnpkg.com/@renovatebot/base-image/-/base-image-14.8.0.tgz#aa2a91522fce2b56daddfe0756e0c0eecee2a8ad"
+  integrity sha512-zB8HxOwdf+Ufh2xRLVM4tgMo3MEq+7ZKSs8e3W2UM01GJ3ZDKWMQP2lDiHiNZ6Ec+6/SDc8yAd8woLHlen9BtA==
   dependencies:
-    "@containerbase/base" "15.1.12"
+    "@containerbase/base" "15.1.13"
 
 "@renovatebot/detect-tools@5.0.0":
   version "5.0.0"
@@ -1906,10 +1906,10 @@ eckey-utils@^0.7.14:
   resolved "https://registry.yarnpkg.com/eckey-utils/-/eckey-utils-0.7.14.tgz#53b325f8cfe9a9bf56ded8d51f1a0e533ae546f2"
   integrity sha512-s/mENS+mMnJjDSydy0muBQQHMTWJ1nPe8EiphANZrf+lv/1u35aP9WvWHTWqCBJ21blNIurGF7UoLjtaOpoCFw==
 
-editorconfig@4.0.1:
-  version "4.0.1"
-  resolved "https://registry.yarnpkg.com/editorconfig/-/editorconfig-4.0.1.tgz#4d86a09a334e0480354da4c69eeb9a82a02417ac"
-  integrity sha512-Eq8Kxnr5Ce8bhT0Ugct7XqjPhLQaoUGEXTop6XWhcguwzlaFkAhTVwCUlGSOcXsiFoBEknlhyzGsmHlesi5eGg==
+editorconfig@4.0.2:
+  version "4.0.2"
+  resolved "https://registry.yarnpkg.com/editorconfig/-/editorconfig-4.0.2.tgz#7eca9af78a2687d84932ef012e62f09777f3958c"
+  integrity sha512-DQhNzU2bwfZDFbPkIOjAlbm1q+NbllxScTpnqaqWfO++ymUDoV2DEB1IZJVXR07/4VBnFLO77uGy+qTNA549yQ==
   dependencies:
     "@one-ini/wasm" "0.2.3"
     commander "^15.1.0"
@@ -2279,10 +2279,10 @@ glob-parent@^5.1.2:
   dependencies:
     is-glob "^4.0.1"
 
-glob@14.0.6:
-  version "14.0.6"
-  resolved "https://registry.yarnpkg.com/glob/-/glob-14.0.6.tgz#40f3f37b4bbd06ad274ba87be801b59dcea71164"
-  integrity sha512-OwXjVP2svY5EyLY75Vek96C8qK43gqrt4xsZ+qSILdnaEiJPXkd62mcfUSNx/TQErQRdu5uM5kF67sfONragKw==
+glob@14.0.7:
+  version "14.0.7"
+  resolved "https://registry.yarnpkg.com/glob/-/glob-14.0.7.tgz#ad4672ab744e8dc0e6479e8bdfb74d04c7b0693e"
+  integrity sha512-ob8P0VbyEjcLG2ycNYmzYhZj65kkcN5b7tt5moGhTq3rkXtuU8MB+i0GIzPtLnSHVF2DkK4M+nQRojDvsOGVJw==
   dependencies:
     minimatch "^11.0.5"
     minipass "^7.1.3"
@@ -3842,10 +3842,10 @@ remark@15.0.1:
     remark-stringify "^11.0.0"
     unified "^11.0.0"
 
-renovate@^45.15.6:
-  version "45.15.6"
-  resolved "https://registry.yarnpkg.com/renovate/-/renovate-45.15.6.tgz#04b405de86d5d1bf9870327c0ac1a59f50c95fea"
-  integrity sha512-DRlirHqOWD6s40Fhdrs0oKPIyldmNTCd3go++DoVa/3YE2iCLKBHOEdIYuigZzZqorS5xScM7o81YKIWUDli1A==
+renovate@^45.17.0:
+  version "45.17.0"
+  resolved "https://registry.yarnpkg.com/renovate/-/renovate-45.17.0.tgz#9d5c58527e803c8275b0546f9304522fff19d41d"
+  integrity sha512-Zi37051yM2DUPwnJdNW3wPTtwWpCCnBKb03KuaXMyZ2fYXtJZjRzUSD6EcoW/grCOy7bgh8Q8mFBRcAE0rDYxA==
   dependencies:
     "@aws-sdk/client-codecommit" "3.1176.0"
     "@aws-sdk/client-ec2" "3.1176.0"
@@ -3878,7 +3878,7 @@ renovate@^45.15.6:
     "@pnpm/parse-overrides" "1001.0.4"
     "@qnighy/marshal" "0.1.3"
     "@redis/client" "6.4.0"
-    "@renovatebot/base-image" "14.6.6"
+    "@renovatebot/base-image" "14.8.0"
     "@renovatebot/detect-tools" "5.0.0"
     "@renovatebot/good-enough-parser" "4.0.3"
     "@renovatebot/osv-offline" "4.5.13"
@@ -3906,7 +3906,7 @@ renovate@^45.15.6:
     dequal "2.0.3"
     detect-indent "7.0.2"
     diff "9.0.0"
-    editorconfig "4.0.1"
+    editorconfig "4.0.2"
     email-addresses "5.0.0"
     emoji-regex "11.0.0"
     emojibase "17.0.0"
@@ -3917,7 +3917,7 @@ renovate@^45.15.6:
     fs-extra "11.4.1"
     git-url-parse "16.1.0"
     github-url-from-git "1.5.0"
-    glob "14.0.6"
+    glob "14.0.7"
     global-agent "3.0.0"
     google-auth-library "11.3.4"
     got "16.2.0"
