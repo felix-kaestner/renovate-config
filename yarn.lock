@@ -403,10 +403,10 @@
   dependencies:
     fs-extra "11.3.0"
 
-"@containerbase/base@15.1.13":
-  version "15.1.13"
-  resolved "https://registry.yarnpkg.com/@containerbase/base/-/base-15.1.13.tgz#8b3b9c1f914f1ac9206e93e104379b2ac4c6dfd7"
-  integrity sha512-XMyByETord4Bvt+aenhxcj5cspvW3eUqzt9cheqo7DOBAyXy/YhQK9b4R+nUnqugnwrhUaB88b/9u0bzNdSRsA==
+"@containerbase/base@15.1.15":
+  version "15.1.15"
+  resolved "https://registry.yarnpkg.com/@containerbase/base/-/base-15.1.15.tgz#f2fd54eb9c39f1864d32c21dbcb2c8c0da5d7883"
+  integrity sha512-MoYp/Cb5x5hL7DGgMSxdbQobGyO+dbOAicK4ukxsmfX4XKBG6W9JsQaR1SgfvRLJKi4VybJuDpnbOegFT/324g==
   dependencies:
     semver "^7.8.5"
 
@@ -878,12 +878,12 @@
   resolved "https://registry.yarnpkg.com/@redis/client/-/client-6.4.0.tgz#5d0f49ef8f046f176e39752b71367e6f6ae57819"
   integrity sha512-XEFSX0W1BUVFwtWC41vk5P/U5CqvacBWypFbmYHdF1gJeIYWWmEzsM2R5mPb+65SdODFQk7xuuMPFP6s1t9nhw==
 
-"@renovatebot/base-image@14.8.0":
-  version "14.8.0"
-  resolved "https://registry.yarnpkg.com/@renovatebot/base-image/-/base-image-14.8.0.tgz#aa2a91522fce2b56daddfe0756e0c0eecee2a8ad"
-  integrity sha512-zB8HxOwdf+Ufh2xRLVM4tgMo3MEq+7ZKSs8e3W2UM01GJ3ZDKWMQP2lDiHiNZ6Ec+6/SDc8yAd8woLHlen9BtA==
+"@renovatebot/base-image@14.8.6":
+  version "14.8.6"
+  resolved "https://registry.yarnpkg.com/@renovatebot/base-image/-/base-image-14.8.6.tgz#0104331a4601f3c0ce636a5e2bb59faf4a24ea9c"
+  integrity sha512-mu+X7A9qbY29Hup4bZgQi1AVnaHQRCb5hv/FgJSSDr+AjIoo4vC4pcTnESjGP7gqNRLxsHqktVQZqEHcSM0WPA==
   dependencies:
-    "@containerbase/base" "15.1.13"
+    "@containerbase/base" "15.1.15"
 
 "@renovatebot/detect-tools@5.0.0":
   version "5.0.0"
@@ -1691,10 +1691,10 @@ croner@11.0.1:
   resolved "https://registry.yarnpkg.com/croner/-/croner-11.0.1.tgz#e7ff1eb914d84e828eced98df163cd2f69331fb4"
   integrity sha512-/fmHcoczPy5cMcmJ6ex7J7LAwb545V1dNmRrdDGP3hwStg/06IYP56YgBySCSdWGDz2PJYQyDukaR8b8R5o2HA==
 
-cronstrue@3.51.0:
-  version "3.51.0"
-  resolved "https://registry.yarnpkg.com/cronstrue/-/cronstrue-3.51.0.tgz#39b70f80dd92201172c870d40ab9bbf2e507c1f5"
-  integrity sha512-yWLe6YxfbDx/5OSzpocD6SyZD1nVo0aO22hUizh7eQX5xO1iDu7qY6w8+2gevRmIu1pElKbIiXrGbeoLEbKmmw==
+cronstrue@3.53.0:
+  version "3.53.0"
+  resolved "https://registry.yarnpkg.com/cronstrue/-/cronstrue-3.53.0.tgz#7d97dcecb57418c39e15005f7bcae7c77ac058ff"
+  integrity sha512-ho1gMki55Uepp5cdxhtyCp9dObFCqt2Yc44byLUbeas9RsyCm9Ac2QPb+VY3bpWnnMa2KS3jEqRgWTa5bnIj5A==
 
 cross-spawn@^7.0.3:
   version "7.1.2"
@@ -3842,10 +3842,10 @@ remark@15.0.1:
     remark-stringify "^11.0.0"
     unified "^11.0.0"
 
-renovate@^45.17.0:
-  version "45.17.0"
-  resolved "https://registry.yarnpkg.com/renovate/-/renovate-45.17.0.tgz#9d5c58527e803c8275b0546f9304522fff19d41d"
-  integrity sha512-Zi37051yM2DUPwnJdNW3wPTtwWpCCnBKb03KuaXMyZ2fYXtJZjRzUSD6EcoW/grCOy7bgh8Q8mFBRcAE0rDYxA==
+renovate@^45.20.2:
+  version "45.20.2"
+  resolved "https://registry.yarnpkg.com/renovate/-/renovate-45.20.2.tgz#ad5c37686d832007396b001ab92dcd2283612f6b"
+  integrity sha512-/JQvuaDtHVLDIXLop65ESIhmnGCfJNL6sOSrzCtYT5icmCZxxxS0YBh4FAEGJmU21gHmVoGNAJ0Ikp/Dx/94JA==
   dependencies:
     "@aws-sdk/client-codecommit" "3.1176.0"
     "@aws-sdk/client-ec2" "3.1176.0"
@@ -3878,7 +3878,7 @@ renovate@^45.17.0:
     "@pnpm/parse-overrides" "1001.0.4"
     "@qnighy/marshal" "0.1.3"
     "@redis/client" "6.4.0"
-    "@renovatebot/base-image" "14.8.0"
+    "@renovatebot/base-image" "14.8.6"
     "@renovatebot/detect-tools" "5.0.0"
     "@renovatebot/good-enough-parser" "4.0.3"
     "@renovatebot/osv-offline" "4.5.13"
@@ -3901,7 +3901,7 @@ renovate@^45.17.0:
     commander "15.1.0"
     common-tags "1.8.2"
     croner "11.0.1"
-    cronstrue "3.51.0"
+    cronstrue "3.53.0"
     deepmerge "4.3.1"
     dequal "2.0.3"
     detect-indent "7.0.2"
@@ -3960,10 +3960,10 @@ renovate@^45.17.0:
     slugify "1.6.9"
     source-map-support "0.5.21"
     strip-json-comments "5.1.0"
-    tar "8.0.2"
+    tar "8.0.3"
     toml-eslint-parser "1.0.3"
     upath "3.0.8"
-    url-join "5.2.0"
+    url-join "6.0.0"
     validate-npm-package-name "7.0.2"
     xmldoc "3.0.0"
     yaml "2.9.1"
@@ -4260,10 +4260,10 @@ tagged-tag@^1.0.0:
   resolved "https://registry.yarnpkg.com/tagged-tag/-/tagged-tag-1.0.0.tgz#a0b5917c2864cba54841495abfa3f6b13edcf4d6"
   integrity sha512-yEFYrVhod+hdNyx7g5Bnkkb0G6si8HJurOoOEgC8B/O0uXLHlaey/65KRv6cuWBNhBgHKAROVpc7QyYqE5gFng==
 
-tar@8.0.2:
-  version "8.0.2"
-  resolved "https://registry.yarnpkg.com/tar/-/tar-8.0.2.tgz#75e8c5ba3ab8cc835e553a7fde7ab264a5571265"
-  integrity sha512-1keL/dBVXwzliTinVjILeV/qZ2K3NNVFpg4JM1h3REOUJFamSLZmzVbCJXS6mF91//NwSaCbQ0gqmNwzE+ExCA==
+tar@8.0.3:
+  version "8.0.3"
+  resolved "https://registry.yarnpkg.com/tar/-/tar-8.0.3.tgz#72940911d647a82785300bbb72055917d6e83d13"
+  integrity sha512-S+Gnl5H2+dD5DF7h4e6BOftgFcCqPv3rDRXCvhPLPeX7o2hnQ/aCax5bjdzRBb886xvBGR1vs+wHComyXbnRhQ==
 
 tar@^7.5.3, tar@^7.5.7:
   version "7.5.23"
@@ -4466,10 +4466,10 @@ upath@3.0.8, upath@^3.0.8:
   resolved "https://registry.yarnpkg.com/upath/-/upath-3.0.8.tgz#4c072fbbe04ef2d88d9ec1923457497bc46dc545"
   integrity sha512-YAsrLMIlhfSCm9rga5TZsJ1mXgahs7N0qOTokzU8mFz35hUrYMvVkaEPefI3rEb/vkAWAOj1Km/qdije9RC1kQ==
 
-url-join@5.2.0:
-  version "5.2.0"
-  resolved "https://registry.yarnpkg.com/url-join/-/url-join-5.2.0.tgz#965f2e7b026375a07c46a4d918a8946d9edc6142"
-  integrity sha512-/tMVQdp/2eE90fGb6npbd2nLHH8jamzLLeZhLEKTz4Rc38wO5AeEuIhoWroWWfQJS50ZzL4Xod9JER/pJWTTEQ==
+url-join@6.0.0:
+  version "6.0.0"
+  resolved "https://registry.yarnpkg.com/url-join/-/url-join-6.0.0.tgz#7c6366428eb8abd0d83ac02df6a01df2ea11db37"
+  integrity sha512-GrPbZO5/Il4fCWGbvu9nWsanTvCBOPluHf3lzCA+NlfTyObhpt4T6MufVyRj4HAkh3XARV1OTPGHmJfj6LI/jg==
 
 validate-npm-package-name@5.0.0:
   version "5.0.0"
