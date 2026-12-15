@@ -1698,10 +1698,10 @@ croner@11.0.1:
   resolved "https://registry.yarnpkg.com/croner/-/croner-11.0.1.tgz#e7ff1eb914d84e828eced98df163cd2f69331fb4"
   integrity sha512-/fmHcoczPy5cMcmJ6ex7J7LAwb545V1dNmRrdDGP3hwStg/06IYP56YgBySCSdWGDz2PJYQyDukaR8b8R5o2HA==
 
-cronstrue@3.59.0:
-  version "3.59.0"
-  resolved "https://registry.yarnpkg.com/cronstrue/-/cronstrue-3.59.0.tgz#f965ac98924fb654a711c7c11d4e1be3a8b7abeb"
-  integrity sha512-Cs8K2fvcuNuibTHOwsbuJ3hns1qjlWJTdKUC1HNPq7pqS9I7/qia9z4YFiR8AKz4MFBs7o+64QFHCIieNuYjbg==
+cronstrue@3.60.0:
+  version "3.60.0"
+  resolved "https://registry.yarnpkg.com/cronstrue/-/cronstrue-3.60.0.tgz#0fc4a1d5bb91a88a3ae50cefe58acf237f3d9a02"
+  integrity sha512-sdpSkkeSdDgJHCUecnA8Y88cr2TX0fVjx57A0Gqh8p0ZdPqpfPm4P+Xo7tzobEvvCgZY55+ewMR/QPEZqOfoJw==
 
 cross-spawn@^7.0.3:
   version "7.1.2"
@@ -2267,10 +2267,10 @@ git-up@^8.1.0:
     is-ssh "^1.4.0"
     parse-url "^9.2.0"
 
-git-url-parse@16.1.0:
-  version "16.1.0"
-  resolved "https://registry.yarnpkg.com/git-url-parse/-/git-url-parse-16.1.0.tgz#3bb6f378a2ba2903c4d8b1cdec004aa85a7ab66f"
-  integrity sha512-cPLz4HuK86wClEW7iDdeAKcCVlWXmrLpb2L+G9goW0Z1dtpNS6BXXSOckUTlJT/LDQViE1QZKstNORzHsLnobw==
+git-url-parse@16.1.1:
+  version "16.1.1"
+  resolved "https://registry.yarnpkg.com/git-url-parse/-/git-url-parse-16.1.1.tgz#d5cd53e009eac203b9406e040695bef655d8ed97"
+  integrity sha512-LsklVS3TuMUSNSIpD71rU2tSNo7fOf9SDp6QJzUoN8R3KZZH/nVFn7q5kZIY7g0URpFIy4WcxluCc2Y0x2k38A==
   dependencies:
     git-up "^8.1.0"
 
@@ -3849,10 +3849,10 @@ remark@15.0.1:
     remark-stringify "^11.0.0"
     unified "^11.0.0"
 
-renovate@^45.28.5:
-  version "45.28.5"
-  resolved "https://registry.yarnpkg.com/renovate/-/renovate-45.28.5.tgz#fc568de8c33f79f7bb34e4be3359a2520a3684f3"
-  integrity sha512-/ZRKAz0dOa9+oV6D10eACOQVs1530zqbbbE+Ws9SCufIP4Tft/or00DT5dYgXbZxVus2NpoUpymMGET8TphAhw==
+renovate@^45.30.2:
+  version "45.30.2"
+  resolved "https://registry.yarnpkg.com/renovate/-/renovate-45.30.2.tgz#3cc6ea6791b90887eccd0e949edb1911f8f739a1"
+  integrity sha512-tfWryiJnb9HOoA4WUDBwW+WuCv0a6f7raIsZ4/Qzn/6bP6ZMzhUw8y3Db42ZhGn58zkoU0lM+8NSPskpjv2ffw==
   dependencies:
     "@aws-sdk/client-codecommit" "3.1176.0"
     "@aws-sdk/client-ec2" "3.1176.0"
@@ -3908,7 +3908,7 @@ renovate@^45.28.5:
     commander "15.1.0"
     common-tags "1.8.2"
     croner "11.0.1"
-    cronstrue "3.59.0"
+    cronstrue "3.60.0"
     deepmerge "4.3.1"
     dequal "2.0.3"
     detect-indent "7.0.2"
@@ -3922,7 +3922,7 @@ renovate@^45.28.5:
     find-packages "10.0.4"
     find-up "8.0.0"
     fs-extra "11.4.1"
-    git-url-parse "16.1.0"
+    git-url-parse "16.1.1"
     github-url-from-git "1.5.0"
     glob "14.0.7"
     global-agent "3.0.0"
