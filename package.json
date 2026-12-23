@@ -19,7 +19,7 @@
     "test": "renovate-config-validator"
   },
   "devDependencies": {
-    "renovate": "^45.43.2"
+    "renovate": "^45.44.0"
   },
   "engines": {
     "node": ">= 18.12.0"
